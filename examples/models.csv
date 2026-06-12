@@ -1,0 +1,5 @@
+model,parameters_b,precision,sequence_length,activation_ratio,target_util_pct
+llama-8b,8,bf16,4096,0.35,88
+mistral-7b,7,fp16,8192,0.42,85
+mixtral-47b,47,bf16,4096,0.30,90
+embedding-1b,1,int8,2048,0.20,80

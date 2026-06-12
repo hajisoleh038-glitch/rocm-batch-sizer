@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocm-batch-sizer"
+version = "0.1.0"
+description = "Safe batch-size estimator for AMD ROCm inference and fine-tuning workloads"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ROCm Batch Sizer contributors"}]
+keywords = ["amd", "rocm", "batch-size", "vram", "inference", "fine-tuning"]
+
+[project.scripts]
+rocm-batch-sizer = "rocm_batch_sizer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rocm_batch_sizer*"]
